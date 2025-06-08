@@ -10,4 +10,4 @@
 | Value Name | toml Type | Unreal Type |
 | ---------- | --------- | ----------- |
 | Index | int | int |
-| ObjectID | string | TSoftObjectPtr\<SDK::UMaterialInstance\> |
+| ObjectID | string | TSoftObjectPtr\<UMaterialInstance\> |
