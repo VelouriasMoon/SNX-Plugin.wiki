@@ -2,7 +2,7 @@
 | ---------- | --------- | ----------- |
 NameID | string | FName
 DescriptionID | string | FName
-Icon | string | enum EItemIcon
+Icon | string | enum [EItemIcon](https://github.com/VelouriasMoon/SNX-Plugin/wiki/EItemIcon)
 Category | string | enum EItemCatagory
 CarryMax | int | int
 BuyPrice | int | int
