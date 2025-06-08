@@ -1,4 +1,10 @@
 - DataTables
   - [[DT_ItemData]]
+  - [[DT_ItemName]]
+  - [[DT_ItemDescription]]
+  - [[DT_Costume_ch0[X]00]]
+  - [[DT_AttachmentData]]
+  - [[DT_AttachmentEquip_ch0[X]00]]
+  - [[ShopTable]]
 - ENums
   - [[EItemIcon]]
