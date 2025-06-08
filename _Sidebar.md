@@ -8,3 +8,11 @@
   - [[ShopTable]]
 - ENums
   - [[EItemIcon]]
+  - [[EItemCategory]]
+  - [[EItemRarity]]
+  - [[EEffecacyRange]]
+  - [[EEffecacyType]]
+  - [[EItemFavorability]]
+  - [[EItemPresentSender]]
+  - [[EUIMain3DEquipCameraID]]
+  - [[EAttachmentCategory]]
